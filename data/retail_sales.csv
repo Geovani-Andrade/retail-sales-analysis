@@ -1,0 +1,27 @@
+order_id,order_date,category,channel,payment_method,quantity,unit_price,unit_cost,discount_pct
+O001,2026-07-02,Eletronicos,Online,Pix,1,1200.00,820.00,0.05
+O002,2026-07-03,Vestuario,Loja Fisica,Cartao Credito,3,110.00,45.00,0.00
+O003,2026-07-05,Acessorios,Online,Cartao Credito,2,85.00,30.00,0.10
+O004,2026-07-08,Eletronicos,Loja Fisica,Cartao Credito,1,1200.00,820.00,0.00
+O005,2026-07-10,Casa e Decoracao,Online,Boleto,2,240.00,120.00,0.15
+O005,2026-07-10,Casa e Decoracao,Online,Boleto,2,240.00,120.00,0.15
+O006,2026-07-12,Vestuario,Online,Pix,4,110.00,45.00,0.10
+O007,2026-07-15,Acessorios,Loja Fisica,Dinheiro,3,85.00,30.00,0.00
+O008,2026-07-18,Eletronicos,Online,Cartao Credito,2,1200.00,820.00,0.12
+O009,2026-07-20,Casa e Decoracao,Loja Fisica,Cartao Credito,1,240.00,120.00,0.00
+O010,2026-07-22,Vestuario,Online,Pix,2,110.00,45.00,
+O011,2026-07-25,Eletronicos,Loja Fisica,Pix,1,1200.00,820.00,0.05
+O012,2026-07-28,Acessorios,Online,Pix,5,85.00,30.00,0.10
+O013,2026-08-01,Casa e Decoracao,Online,Cartao Credito,3,240.00,120.00,0.15
+O014,2026-08-03,Vestuario,Loja Fisica,Cartao Debito,2,110.00,45.00,0.00
+O015,2026-08-06,Eletronicos,Online,Pix,1,1200.00,820.00,0.10
+O016,2026-08-09,Acessorios,Loja Fisica,Cartao Credito,4,85.00,30.00,0.00
+O017,2026-08-12,Casa e Decoracao,Loja Fisica,Pix,2,240.00,120.00,0.05
+O018,2026-08-14,Vestuario,Online,Cartao Credito,3,110.00,45.00,0.10
+O018,2026-08-14,Vestuario,Online,Cartao Credito,3,110.00,45.00,0.10
+O019,2026-08-17,Eletronicos,Loja Fisica,Cartao Credito,2,1200.00,820.00,0.00
+O020,2026-08-20,Acessorios,Online,Boleto,3,85.00,30.00,
+O021,2026-08-23,Casa e Decoracao,Online,Pix,1,240.00,120.00,0.15
+O022,2026-08-26,Vestuario,Loja Fisica,Pix,5,110.00,45.00,0.05
+O023,2026-08-28,Eletronicos,Online,Cartao Credito,1,1200.00,820.00,0.12
+O024,2026-08-30,Acessorios,Loja Fisica,Cartao Debito,2,85.00,30.00,0.00
